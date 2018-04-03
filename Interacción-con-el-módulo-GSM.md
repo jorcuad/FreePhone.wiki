@@ -1,0 +1,2 @@
+* Mediante minicom
+* Mediante python
