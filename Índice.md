@@ -1,6 +1,6 @@
 
 1. Introducción
-2. Objetivos
+2. [Objetivos](https://github.com/jorcuad/ScratchPhone/wiki/Objetivos)
 3. Piezas
 4. Instalación
    * Sistema Operativo
