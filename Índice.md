@@ -1,4 +1,4 @@
-# Índice
+
 1. Introducción
 2. Objetivos
 3. Piezas
