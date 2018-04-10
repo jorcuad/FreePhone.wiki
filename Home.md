@@ -1,1 +1,3 @@
-Welcome to the ScratchPhone wiki!
+Welcome to the FreePhone wiki!
+
+This wiki is by now in spanish but we will translate it to english shortly. If you want to collabotare with it,  you can contact us in Twitter at [@mindcrypt](https://twitter.com/mindcrypt) or [@coke727](https://twitter.com/coke727).
