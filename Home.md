@@ -1,7 +1,7 @@
 Welcome to the FreePhone wiki!
 
 * [Versión en Español](https://github.com/jorcuad/FreePhone/wiki/0.-%C3%8Dndice).
-* [English Version](https://github.com/jorcuad/FreePhone/wiki/%230-Index).
+* [English Version](https://github.com/jorcuad/FreePhone/wiki/%230-Index) (Work in progress).
 
 [[https://github.com/jorcuad/FreePhone/blob/master/images/preview.JPG]]
 
