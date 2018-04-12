@@ -6,4 +6,4 @@ In this repository you will find the summary of a huge amount of knowledge that 
 
 ***
 
-[Next: Objetivos](https://github.com/jorcuad/FreePhone/wiki/%232-Objectives)
+[Next: Objectives](https://github.com/jorcuad/FreePhone/wiki/%232-Objectives)
