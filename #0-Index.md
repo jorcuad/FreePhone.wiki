@@ -1,6 +1,6 @@
 0. [Index](https://github.com/jorcuad/FreePhone/wiki/%230-Index)
 1. [Introduction](https://github.com/jorcuad/FreePhone/wiki/%231-Introduction)
-2. Objectives (Translating)
+2. [Objectives](https://github.com/jorcuad/FreePhone/wiki/%232-Objectives)
 3. Parts (Translating)
 4. Installation (Translating)
    1. Operative System (Translating)
