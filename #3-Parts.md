@@ -17,7 +17,18 @@ The module used in the project uses a SIMCOM SIM900 chipset. There are many modu
 [[https://github.com/jorcuad/FreePhone/blob/master/images/gsm.jpg|alt=SIM900 GSM]]
 
 ## Battery
-(TBD)
+The first aproach was buying some bateries in an electronic component store. It worked fine but if you want to power the battery some extra piezes are needed and that adds more complexity to the mount proces. For that reason we decided to try recycle a power bank. It's easy to desmount the piezes, not an expecific model is needed and we can use an usb wire to power the other modules. We have used one with two power output for powering the SBC and the GSM independently since the Raspberry Pi can't power the GSM itself. The other modules consume few power but the GSM will generate peaks of consume when is calling. When a peak happens the Raspberry Pi can't give enough power to the GSM, so, the module will not stablish the call or the device will reboot.
+
+[[https://github.com/jorcuad/FreePhone/blob/master/images/powerbank.jpg|alt=Powerbank]]
+
+## Speakers and microphone
+The project uses a recycled headset and microphone. We removed the plastic parts, getting only the speakers and microphone, it was not needed to cut the wires and the jack connectors can be keep to connect them directly to the GSM. In other GSMs the connection can be made with a bit of soldering but a jack connection is simpler.
+
+## Case
+
+We have design a simple case using [3D Builder](https://www.microsoft.com/es-es/store/p/3d-builder/9wzdncrfj3t6). It is a free software from Microsoft. In the first steps we thought about it like something optional but after some time carrying the prototypes in the backpack or in a box the wirings get damaged, so, we decided to make a case. 3D builder is really easy to use, it's not suitable fot complex designs and it is so manual but it allowed us to design a simple case.
+
+[[https://github.com/jorcuad/FreePhone/blob/master/images/case.JPG|alt=Case Design]]
 
 ***
 [Next: Installation (Translating)]
