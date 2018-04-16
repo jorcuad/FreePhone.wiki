@@ -31,4 +31,4 @@ We have design a simple case using [3D Builder](https://www.microsoft.com/es-es/
 [[https://github.com/jorcuad/FreePhone/blob/master/images/case.JPG|alt=Case Design]]
 
 ***
-[Next: Installation (Translating)]
+[Next: Installation](https://github.com/jorcuad/FreePhone/wiki/%234-Installation)
