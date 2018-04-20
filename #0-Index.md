@@ -4,7 +4,7 @@
 3. [Parts](https://github.com/jorcuad/FreePhone/wiki/%233-Parts)
 4. [Installation](https://github.com/jorcuad/FreePhone/wiki/%234-Installation)
    1. [Operative System](https://github.com/jorcuad/FreePhone/wiki/%234.1-Operative-System-installation)
-   2. Screen (Translating)
+   2. [Touch Screen](https://github.com/jorcuad/FreePhone/wiki/%234.2-Touch-Screen-Installation)
    3. GSM Module (Translating)
 5. GSM Use (Translating)
    1. Minicom (Translating)
