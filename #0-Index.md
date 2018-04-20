@@ -5,7 +5,7 @@
 4. [Installation](https://github.com/jorcuad/FreePhone/wiki/%234-Installation)
    1. [Operative System](https://github.com/jorcuad/FreePhone/wiki/%234.1-Operative-System-installation)
    2. [Touch Screen](https://github.com/jorcuad/FreePhone/wiki/%234.2-Touch-Screen-Installation)
-   3. GSM Module (Translating)
+   3. [GSM Module](https://github.com/jorcuad/FreePhone/wiki/%234.3-GSM-Module-Installation)
 5. GSM Use (Translating)
    1. Minicom (Translating)
    2. Python (Translating)
