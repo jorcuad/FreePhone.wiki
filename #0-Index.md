@@ -8,7 +8,7 @@
    3. [GSM Module](https://github.com/jorcuad/FreePhone/wiki/%234.3-GSM-Module-Installation)
 5. [GSM Use](https://github.com/jorcuad/FreePhone/wiki/%235-GSM-Use)
    1. [Minicom](https://github.com/jorcuad/FreePhone/wiki/%235.1-Using-Minicom)
-   2. Python (Translating)
+   2. [Python](https://github.com/jorcuad/FreePhone/wiki/%235.2-Using-Python)
 6. User Interface (Translating)
 7. Building (Translating)
 8. Case (Translating)
