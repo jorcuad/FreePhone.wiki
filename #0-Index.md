@@ -9,7 +9,7 @@
 5. [GSM Use](https://github.com/jorcuad/FreePhone/wiki/%235-GSM-Use)
    1. [Minicom](https://github.com/jorcuad/FreePhone/wiki/%235.1-Using-Minicom)
    2. [Python](https://github.com/jorcuad/FreePhone/wiki/%235.2-Using-Python)
-6. User Interface (Translating)
+6. [User Interface](https://github.com/jorcuad/FreePhone/wiki/%236-User-Interface)
 7. [Building](https://github.com/jorcuad/FreePhone/wiki/%237-Building)
 8. Case (Translating)
  
