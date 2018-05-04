@@ -26,4 +26,4 @@
 
 [[https://github.com/jorcuad/FreePhone/blob/master/images/in_case.jpg]]
 ***
-[Next: Case (Translating)]
+[Next: Case](https://github.com/jorcuad/FreePhone/wiki/%238-Case)
