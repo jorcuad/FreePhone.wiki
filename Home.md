@@ -9,4 +9,4 @@ By the moment this wiki is only in Spanish but we are translating it to English.
 
 [[https://github.com/jorcuad/FreePhone/blob/master/images/parts.jpg]]
 
-Go to [Index](https://github.com/jorcuad/ScratchPhone/wiki/0.-%C3%8Dndice).
+Go to [Index](https://github.com/jorcuad/FreePhone/wiki/%230-Index)/Ir al [Índice](https://github.com/jorcuad/FreePhone/wiki/0.-%C3%8Dndice).
