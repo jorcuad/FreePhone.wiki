@@ -11,5 +11,5 @@
    2. [Python](https://github.com/jorcuad/FreePhone/wiki/%235.2-Using-Python)
 6. [User Interface](https://github.com/jorcuad/FreePhone/wiki/%236-User-Interface)
 7. [Building](https://github.com/jorcuad/FreePhone/wiki/%237-Building)
-8. Case (Translating)
+8. [Case](https://github.com/jorcuad/FreePhone/wiki/%238-Case)
  
