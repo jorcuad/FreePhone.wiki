@@ -10,6 +10,6 @@
    1. [Minicom](https://github.com/jorcuad/FreePhone/wiki/%235.1-Using-Minicom)
    2. [Python](https://github.com/jorcuad/FreePhone/wiki/%235.2-Using-Python)
 6. User Interface (Translating)
-7. Building (Translating)
+7. [Building](https://github.com/jorcuad/FreePhone/wiki/%237-Building)
 8. Case (Translating)
  
