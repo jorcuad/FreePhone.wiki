@@ -3,4 +3,4 @@
 * [GSM module installation.](https://github.com/jorcuad/FreePhone/wiki/%234.3-GSM-Module-Installation)
 
 ***
-[Next: GSM Use (Translation)]
+[Next: GSM Use](https://github.com/jorcuad/FreePhone/wiki/%235-GSM-Use)
