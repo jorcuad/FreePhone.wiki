@@ -2,6 +2,11 @@
 
 [[https://github.com/jorcuad/FreePhone/blob/master/images/conection.png]]
 
+## Video
+Here, you can see a short video about how to build the mobile.
+
+[![Building Video](https://github.com/jorcuad/FreePhone/blob/master/images/preview.png)](https://raw.githubusercontent.com/jorcuad/FreePhone/master/images/building_freephone.mp4)
+
 ## Process pictures
 
 [[https://github.com/jorcuad/FreePhone/blob/master/images/parts.jpg]]
