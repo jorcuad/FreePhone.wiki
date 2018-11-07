@@ -9,4 +9,8 @@ By the moment this wiki is only in Spanish but we are translating it to English.
 
 [[https://github.com/jorcuad/FreePhone/blob/master/images/parts.jpg]]
 
+Here, you can see a short video about how to build the mobile.
+
+[![Building Video](https://github.com/jorcuad/FreePhone/blob/master/images/preview.png)](https://raw.githubusercontent.com/jorcuad/FreePhone/master/images/building_freephone.mp4)
+
 Go to [Index](https://github.com/jorcuad/FreePhone/wiki/%230-Index)/Ir al [Índice](https://github.com/jorcuad/FreePhone/wiki/0.-%C3%8Dndice).
